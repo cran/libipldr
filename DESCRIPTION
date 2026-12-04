@@ -1,40 +1,46 @@
 Package: libipldr
-Title: R Bindings to the 'Rust' 'IPLD' Library
-Version: 0.1.1
+Title: R Bindings to 'Rust' 'IPLD' Libraries
+Version: 0.2.0
 Authors@R: c(
     person(given = "Johannes B.",
            family = "Gruber",
            email = "JohannesB.Gruber@gmail.com",
-           role = c("aut", "cre"),
+           role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0001-9177-1772")),
     person(given = "Ilya",
            family = "Siamionau",
-           role = "ctb",
-           comment = "Author of the original python-libipld Rust implementation"))
+           role = c("ctb", "cph"),
+           comment = "Author of the original python-libipld Rust implementation"),
+    person(given = "Authors of the dependency Rust crates",
+           role = "cph",
+           comment = "see inst/AUTHORS file"))
 Description: Provides R bindings to decode DAG-CBOR (Directed Acyclic Graph
     Concise Binary Object Representation) encoded data, CIDs (Content Identifiers),
     and CAR (Content Addressable aRchive) files using the 'Rust' 'IPLD'
-    (InterPlanetary Linked Data) library <https://github.com/ipld/libipld>.
+    (InterPlanetary Linked Data) crates 'ipld-core'
+    <https://github.com/ipld/rust-ipld-core> and 'serde_ipld_dagcbor'
+    <https://github.com/ipld/serde_ipld_dagcbor>.
     This is especially useful for working with data from 'IPFS'
     (InterPlanetary File System) and 'AtProto' (Bluesky) applications.
 License: MIT + file LICENSE
 URL: https://github.com/JBGruber/libipldr
 BugReports: https://github.com/JBGruber/libipldr/issues
 Encoding: UTF-8
-Config/rextendr/version: 0.4.2
-SystemRequirements: Cargo (Rust's package manager), rustc >= 1.65
+Config/rextendr/version: 0.5.0
+SystemRequirements: Cargo (Rust's package manager), rustc >= 1.81
 Suggests: testthat (>= 3.0.0), rextendr (>= 0.2.0), httr2, jsonlite,
         spelling
 Config/testthat/edition: 3
 Depends: R (>= 4.2)
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
 Language: en-US
 NeedsCompilation: yes
-Packaged: 2026-05-20 11:44:19 UTC; johannes
-Author: Johannes B. Gruber [aut, cre] (ORCID:
+Packaged: 2026-12-04 09:27:04 UTC; johannes
+Author: Johannes B. Gruber [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0001-9177-1772>),
-  Ilya Siamionau [ctb] (Author of the original python-libipld Rust
-    implementation)
+  Ilya Siamionau [ctb, cph] (Author of the original python-libipld Rust
+    implementation),
+  Authors of the dependency Rust crates [cph] (see inst/AUTHORS file)
 Maintainer: Johannes B. Gruber <JohannesB.Gruber@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-05-27 19:40:02 UTC
+Date/Publication: 2026-12-04 13:30:30 UTC
